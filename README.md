@@ -30,8 +30,12 @@ https://github.com/user-attachments/assets/47e4e02a-9882-4969-8bf7-aefddca7af27
 ### 2. Navigate tool
 ![Navigate](CADET_SYSTEM_2.png)
 
-### 3. Voice via Move(Navi)
+### 3. Voice via Move(Navi-ROS2)
 https://github.com/user-attachments/assets/1a6b042b-9a90-4d49-93da-be9e23cf0096
+
+### 4. Voice via Talk and move(Talk and Move-LLM)
+https://github.com/user-attachments/assets/20762328-05de-4e86-9af8-53562b2d8443
+
 
 ---
 
